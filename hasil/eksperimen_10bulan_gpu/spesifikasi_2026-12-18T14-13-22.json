@@ -1,0 +1,13 @@
+{
+  "sesi": "2026-12-18T14-13-22",
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "n_cpu": 2,
+  "ram_total": "12Gi",
+  "disk_free": "113G",
+  "python": "3.13.18",
+  "spark": "4.0.1",
+  "java": "21.0.13.1",
+  "skala": "10bulan",
+  "runtime": "gpu",
+  "n_baris": 37945290
+}

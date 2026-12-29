@@ -1,0 +1,4 @@
+run,sesi,runtime,cpu_model,n_cpu,ram_total,disk_free,python,spark,java,n_baris
+cpu-10,2026-12-18T08-52-48,cpu,Intel(R) Xeon(R) CPU @ 2.20GHz,2,12Gi,108G,3.13.18,4.0.1,21.0.13.1,37945290
+cpu-1,2026-12-18T13-46-08,cpu,Intel(R) Xeon(R) CPU @ 2.20GHz,2,12Gi,93G,3.13.18,4.0.1,21.0.13.1,3724882
+t4-10,2026-12-18T14-13-22,gpu,Intel(R) Xeon(R) CPU @ 2.00GHz,2,12Gi,113G,3.13.18,4.0.1,21.0.13.1,37945290

@@ -1,0 +1,14 @@
+format,kompresi,layout,tulis_median,tulis_iqr,n_file,mb,rasio_tulis_vs_none
+parquet,snappy,none,110.906,8.645,8,756.8,1.0
+parquet,snappy,month,107.499,5.956,19,747.9,0.969
+parquet,snappy,day,161.449,13.958,524,748.3,1.456
+parquet,zstd,none,120.06,9.196,8,592.6,1.0
+parquet,zstd,month,117.274,9.305,19,586.1,0.977
+parquet,zstd,day,165.892,13.303,524,622.4,1.382
+orc,snappy,none,122.594,6.142,8,854.5,1.0
+orc,snappy,month,114.151,9.363,19,854.4,0.931
+orc,snappy,day,117.04,7.171,524,856.3,0.955
+orc,zstd,none,125.865,4.048,8,562.0,1.0
+orc,zstd,month,122.772,6.463,19,561.8,0.975
+orc,zstd,day,127.317,5.335,524,564.0,1.012
+csv,none,none,195.439,9.743,8,3757.5,1.0
